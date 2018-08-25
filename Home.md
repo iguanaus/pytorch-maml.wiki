@@ -30,3 +30,8 @@ python -m pip install setproctitle --user
 
 Now, it is running. But I get the error of:
 OSError: [Errno 2] No such file or directory: '../data/omniglot/images_evaluation'
+
+Current run function on the cluster:
+python src/maml.py maml-omniglot-5way-1shot-TEST --dataset omniglot --num_cls 5 --num_inst 1 --batch 1 --m_batch 32 --num_updates 15000 --num_inner_updates 5 --lr 1e-1 --meta_lr 1e-3 --gpu 2
+
+
