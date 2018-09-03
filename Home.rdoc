@@ -46,6 +46,13 @@ Extending on 9/3:
     loss += l.data.cpu().numpy()[0]
 IndexError: too many indices for array
 
+Edited line 30 in score.py to remove the [0]
+loss += l.data.cpu().numpy()
+
+It now seems to run. 
+
+To try and get the log files, I made a directory named logs in the root folder (pytorch-maml)
+
 
 
 
