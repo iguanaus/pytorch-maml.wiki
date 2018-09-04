@@ -53,6 +53,13 @@ It now seems to run.
 
 To try and get the log files, I made a directory named logs in the root folder (pytorch-maml)
 
+Structure and things to know:
+* Between the meta-train and meta-test
+
+Run this with:
+
+python maml.py maml-omniglot-5way-1shot-TEST --dataset omniglot --num_cls 4 --num_inst 3 --batch 3 --m_batch 32 --num_updates 1000 --num_inner_updates 5 --lr 1e-1 --meta_lr 1e-3 --gpu 0
+
 
 
 
